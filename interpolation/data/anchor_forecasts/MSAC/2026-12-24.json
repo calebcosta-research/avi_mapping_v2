@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-24",
+  "center_id": "MSAC",
+  "source": "extract",
+  "zones": {
+    "1833": {
+      "zone_name": "Mount Shasta",
+      "danger": {
+        "below_treeline": 2,
+        "treeline": 3,
+        "alpine": 3
+      },
+      "problems": [
+        {
+          "type": "Storm Slab",
+          "likelihood": "likely",
+          "size_min": 1.0,
+          "size_max": 2.0,
+          "aspects": [],
+          "elevation_bands": []
+        }
+      ]
+    }
+  },
+  "center_summary": {
+    "danger_max": {
+      "alpine": 3,
+      "treeline": 3,
+      "below_treeline": 2
+    },
+    "active_problem_types": [
+      "Storm Slab"
+    ],
+    "problem_likelihood_max": {
+      "Storm Slab": "likely"
+    }
+  }
+}
